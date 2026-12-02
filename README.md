@@ -13,7 +13,7 @@ Everything in this project is strictly fictional, educational, and school-safe.
 - **Udit Taneja**
 - **Ratnesh Kumar**
 - **Ved Singh**
-- **Harsh Munday**
+
 
 ---
 
